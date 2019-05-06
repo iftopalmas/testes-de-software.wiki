@@ -13,4 +13,5 @@ a implementação de uma https://pt.wikipedia.org/wiki/Máximo_divisor_comum#Pro
 7. [ ] Propriedade 8
 8. [ ] Propriedade 12
 9. [ ] Caso Geral
+10. [ ] Outras propriedades
 
