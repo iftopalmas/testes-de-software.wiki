@@ -5,6 +5,7 @@ o MDC, seguindo o Test-Driven Development, que permite ver como
 a implementação de uma https://pt.wikipedia.org/wiki/Máximo_divisor_comum#Propriedades[propriedade do MDC] pode quebrar outra propriedade já implementada, fazendo os testes de tal propriedade falharem.
 
 - Propriedade 1
+- Propriedade 2
 - Propriedade 3
 - Propriedade 4
 - Propriedade 5
