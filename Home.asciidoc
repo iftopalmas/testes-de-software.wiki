@@ -4,14 +4,7 @@ Apresenta uma ordem didática de implementação de um algoritmo para calcular
 o MDC, seguindo o Test-Driven Development, que permite ver como 
 a implementação de uma https://pt.wikipedia.org/wiki/Máximo_divisor_comum#Propriedades[propriedade do MDC] pode quebrar outra propriedade já implementada, fazendo os testes de tal propriedade falharem.
 
-- Propriedade 1
-- Propriedade 2
-- Propriedade 3
-- Propriedade 4
-- Propriedade 5
-- Propriedade 6
-- Propriedade 7
-- Propriedade 8
+- Propriedade 1 a 8
 - Propriedade 12
 - https://pt.wikipedia.org/wiki/Máximo_divisor_comum#Determinação_do_máximo_divisor_comum[Caso Geral]
 - Outras propriedades
