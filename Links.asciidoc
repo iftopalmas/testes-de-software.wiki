@@ -1,2 +1,2 @@
 - https://www.infoq.com/articles/test-driven-design-java
-- https://ieeexplore.ieee.org/abstract/document/4343755
+- https://ieeexplore.ieee.org/abstract/document/4343755[A Comparative Case Study on the Impact of Test-Driven Development on Program Design and Test Coverage]
