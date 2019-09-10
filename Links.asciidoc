@@ -1,2 +1,3 @@
 - https://www.infoq.com/articles/test-driven-design-java
 - https://ieeexplore.ieee.org/abstract/document/4343755[A Comparative Case Study on the Impact of Test-Driven Development on Program Design and Test Coverage]
+- https://phauer.com/2019/modern-best-practices-testing-java/[Modern Best Practices for Testing in Java]
